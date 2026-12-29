@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080d20"><meta name="description" content="Портфолио Нелли — AI, чат-боты, автоматизация и цифровые решения"><title>Портфолио Нелли</title><link rel="stylesheet" href="style.css?v=14"></head>
+<body>
+<div class="body-grid"></div>
+<header class="topbar"><button class="brand" aria-label="Портфолио Нелли — главная" data-action="home"><span class="brand-mark">Н.</span><span>Портфолио Нелли</span></button><nav aria-label="Основная навигация"><button data-action="home">Главная</button><button data-action="about">Обо мне</button><button data-action="projects">Проекты</button><button data-action="pricing">Прайс</button><button data-action="contact">Контакты</button></nav><button class="nav-contact" data-action="contact">Обсудить проект</button></header>
+<main>
+<section id="intro" class="intro" aria-label="Открыть портфолио">
+ <div class="intro-caption">AI &nbsp; / &nbsp; АВТОМАТИЗАЦИЯ &nbsp; / &nbsp; DIGITAL</div>
+ <div class="stage">
+  <button class="laptop" id="laptop" aria-label="Открыть ноутбук и посмотреть портфолио">
+    <div class="laptop-lid">
+       <div class="lid-face"><span class="lid-logo">Н.</span><span class="lid-small">НЕЛЛИ</span><h1>Портфолио<span>.</span></h1><p>От идеи до работающего решения</p><div class="lid-edge"></div></div>
+       <div class="screen-face"><div class="screen-inner"><span>Н.</span><div class="boot-title">Портфолио Нелли</div><div class="loader"><i></i></div></div></div>
+    </div>
+    <div class="laptop-base"><div class="keyboard" aria-hidden="true"></div><div class="trackpad"></div><div class="base-notch"></div></div>
+  </button>
+ </div>
+ <div class="intro-actions"><button class="primary" data-action="projects"><span class="power-icon">⏻</span> Открыть портфолио</button><button class="subtle" data-action="skip">Пропустить вступление</button></div>
+ <footer class="intro-bottom"><span>Копирайтинг · Технологии · Креатив</span><span>Нелли © 2026</span></footer>
+</section>
+<section class="desktop" id="desktop" hidden aria-label="Рабочий стол портфолио">
+ <div class="desktop-surface"></div>
+ <div class="desktop-content">
+   <div class="desktop-heading"><div><p class="eyebrow">РАБОЧИЙ СТОЛ</p><h2>Мои проекты<span>.</span></h2></div><p>Выберите папку, чтобы познакомиться с работами</p></div>
+   <div class="folders" id="folders"></div>
+   <div class="avatar-stage"><img src="assets/avatar.webp" alt="Фирменный аватар Нелли в бордовом свитшоте, длинной джинсовой юбке и тёмных очках"></div>
+   <button class="about-teaser" data-action="about"><span class="teaser-label">Знакомство</span><strong>Привет,<br>я Нелли<span>.</span></strong><span>Обо мне</span></button>
+   <div class="desktop-note">Технологии, смыслы<br>и индивидуальность.</div>
+ </div>
+ <div class="taskbar" aria-label="Панель задач"><button class="task-home" data-action="home" aria-label="Главная">Н.</button><span class="task-separator"></span><button data-action="projects">Проекты</button><button data-action="about">Обо мне</button><button data-action="pricing">Прайс</button><button data-action="contact">Контакты</button><div id="minimized" class="minimized"></div><span class="task-end">N / PORTFOLIO</span></div>
+</section>
+</main>
+<div id="windows" class="window-layer" aria-live="polite"></div><div id="seeds" aria-hidden="true"></div>
+<template id="win-template"><section class="app-window" role="dialog" aria-modal="false"><div class="window-bar"><span class="win-icon"></span><span class="win-title"></span><div class="win-controls"><button data-win="min" aria-label="Свернуть">−</button><button data-win="max" aria-label="Развернуть">□</button><button data-win="close" aria-label="Закрыть">×</button></div></div><div class="window-body"></div></section></template>
+<script src="app.js?v=16"></script><script src="scarf.js?v=3" defer></script>
+</body></html>
