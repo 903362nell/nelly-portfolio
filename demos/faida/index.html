@@ -1,0 +1,298 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ФАИДА · Ой, крыши перепутались!</title><style>html{background:#fffcf0}body{margin:0;padding:0 10px 24px}button,a{-webkit-tap-highlight-color:transparent}</style></head><body>
+<!-- ФАИДА · «Ой, крыши перепутались!» · Вставьте весь блок в HTML-блок GetCourse -->
+<div id="faida-roofs-2026" class="fr-game">
+<style>
+/* Все правила ограничены контейнером #faida-roofs-2026 */
+#faida-roofs-2026{--fr-ink:#302c29;--fr-yellow:#ffdc50;--fr-gold:#d5a423;--fr-paper:#fffdf5;--fr-border:#ddd1b4;--fr-muted:#665f52;box-sizing:border-box;color:var(--fr-ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;max-width:920px;width:100%;margin:20px auto;padding:12px;overflow-wrap:anywhere}
+#faida-roofs-2026 *,#faida-roofs-2026 *::before,#faida-roofs-2026 *::after{box-sizing:border-box}
+#faida-roofs-2026 .fr-shell{background:var(--fr-paper);border:2px solid var(--fr-border);border-radius:26px;overflow:hidden;box-shadow:0 12px 30px #46370713}
+#faida-roofs-2026 .fr-header{display:flex;align-items:center;gap:14px;background:#fff2ba;padding:18px 22px;border-bottom:2px solid var(--fr-border)}
+#faida-roofs-2026 .fr-character{width:84px;height:84px;object-fit:contain;flex:0 0 auto}
+#faida-roofs-2026 .fr-logo{max-width:100px;max-height:48px;object-fit:contain;margin-left:auto}
+#faida-roofs-2026 .fr-header-label{font-weight:800;font-size:18px;line-height:1.3}
+#faida-roofs-2026 .fr-content{padding:clamp(18px,4vw,40px)}
+#faida-roofs-2026 h1,#faida-roofs-2026 h2,#faida-roofs-2026 h3{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.22;letter-spacing:-.025em;margin:0 0 16px;color:#28241f}
+#faida-roofs-2026 h1{font-size:clamp(28px,5vw,45px)}
+#faida-roofs-2026 h2{font-size:clamp(24px,4vw,34px)}
+#faida-roofs-2026 h3{font-size:clamp(20px,3vw,25px)}
+#faida-roofs-2026 p{margin:0 0 16px}
+#faida-roofs-2026 .fr-lead{font-size:clamp(17px,2.6vw,20px)}
+#faida-roofs-2026 .fr-minor{color:var(--fr-muted);font-size:14px}
+#faida-roofs-2026 .fr-tag{display:inline-flex;background:#fff1a8;border:1px solid #e4cf75;border-radius:99px;padding:8px 13px;margin-bottom:22px;font-weight:650;font-size:14px}
+#faida-roofs-2026 .fr-button{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border:2px solid #2f2b25;border-radius:14px;color:#211d17;background:var(--fr-yellow);text-decoration:none;font:700 16px/1.3 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;text-align:center;cursor:pointer;touch-action:manipulation;max-width:100%;white-space:normal}
+#faida-roofs-2026 .fr-button:hover:not(:disabled){background:#ffe77f}
+#faida-roofs-2026 .fr-button:focus-visible,#faida-roofs-2026 summary:focus-visible{outline:4px solid #12628f;outline-offset:3px}
+#faida-roofs-2026 .fr-button:disabled,#faida-roofs-2026 .fr-button.fr-unavailable{background:#eeeae1;color:#716d66;border-color:#c8c3b8;cursor:not-allowed;text-decoration:none}
+#faida-roofs-2026 .fr-button.fr-secondary{background:white}
+#faida-roofs-2026 .fr-stack{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0}
+#faida-roofs-2026 .fr-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--fr-border)}
+#faida-roofs-2026 .fr-nav .fr-button:last-child{margin-left:auto}
+#faida-roofs-2026 .fr-stepper{display:flex;align-items:stretch;gap:6px;margin:0 0 26px;padding:0;list-style:none}
+#faida-roofs-2026 .fr-stepper li{flex:1;text-align:center;padding:9px 4px;border-radius:10px;background:#ede8da;font-size:clamp(11px,2vw,14px);font-weight:650}
+#faida-roofs-2026 .fr-stepper li[aria-current="step"]{background:var(--fr-yellow);border:1px solid #cba323}
+#faida-roofs-2026 .fr-card{border:1px solid var(--fr-border);border-radius:18px;background:white;padding:clamp(14px,3vw,22px);margin:18px 0}
+#faida-roofs-2026 .fr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#faida-roofs-2026 .fr-word{text-align:center}
+#faida-roofs-2026 .fr-ar{font-family:"Noto Naskh Arabic","Noto Sans Arabic","Geeza Pro","Traditional Arabic",Tahoma,serif;font-size:clamp(32px,7vw,46px);line-height:1.85;direction:rtl;unicode-bidi:isolate;display:block;white-space:nowrap;letter-spacing:0}
+#faida-roofs-2026 .fr-phrase{font-size:clamp(27px,6vw,40px)}
+#faida-roofs-2026 .fr-audio{margin-top:14px}
+#faida-roofs-2026 .fr-diagram{display:flex;justify-content:center;align-items:flex-end;gap:clamp(22px,5vw,70px);padding:28px 10px 12px;background:#fffaf0;border:1px solid #e7decc;border-radius:16px;overflow:hidden}
+#faida-roofs-2026 .fr-house-set{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0}
+#faida-roofs-2026 .fr-house{--size:128px;width:var(--size);max-width:100%;display:flex;flex-direction:column;align-items:center;gap:12px;padding:6px;border:4px solid transparent;border-radius:12px;transition:border-color .25s,background .25s}
+#faida-roofs-2026 .fr-house.fr-small{--size:68px}
+#faida-roofs-2026 .fr-roof{width:100%;aspect-ratio:1.65/1;background:#c8c1b2;clip-path:polygon(50% 0%,100% 100%,0% 100%)}
+#faida-roofs-2026 .fr-square{width:100%;aspect-ratio:1;background:#c8c1b2;border:2px solid #8b8273}
+#faida-roofs-2026 .fr-house.fr-highlight{border-color:#b07800;background:#fff0a3}
+#faida-roofs-2026 .fr-house-label{font-size:13px;color:var(--fr-muted);margin:10px 0 0;text-align:center}
+#faida-roofs-2026 .fr-demo-word{min-height:75px;text-align:center;padding:8px}
+#faida-roofs-2026 .fr-message{font-size:14px;color:#685126;min-height:1.5em}
+#faida-roofs-2026 .fr-instruction{border-left:5px solid #edcc53;padding:4px 0 4px 16px;margin:22px 0}
+#faida-roofs-2026 .fr-instruction h3{margin-bottom:9px}
+#faida-roofs-2026 details{border:1px solid var(--fr-border);border-radius:15px;padding:14px 18px;margin:20px 0;background:#fffbed}
+#faida-roofs-2026 summary{cursor:pointer;font-weight:750;min-height:28px}
+#faida-roofs-2026 details p{margin:12px 0 0}
+#faida-roofs-2026 .fr-stories{border-top:1px solid #dfc983;margin-top:22px;padding-top:22px}
+#faida-roofs-2026 .fr-end{background:#fff4cc;border:1px solid #dfc983;border-radius:18px;padding:clamp(16px,3vw,25px);margin-top:34px}
+#faida-roofs-2026 .fr-screen{margin:0}
+#faida-roofs-2026.fr-js .fr-screen[hidden],#faida-roofs-2026.fr-js .fr-stepper[hidden]{display:none!important}
+#faida-roofs-2026 .fr-missing{font-size:13px;color:#716d66}
+#faida-roofs-2026 .fr-sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:480px){#faida-roofs-2026{padding:4px;margin:6px auto}#faida-roofs-2026 .fr-header{padding:12px 15px}#faida-roofs-2026 .fr-character{width:62px;height:62px}#faida-roofs-2026 .fr-header-label{font-size:15px}#faida-roofs-2026 .fr-grid{gap:9px}#faida-roofs-2026 .fr-word{padding:11px 6px}#faida-roofs-2026 .fr-word .fr-button{font-size:14px;padding:10px 6px;width:100%}#faida-roofs-2026 .fr-house{--size:104px}#faida-roofs-2026 .fr-house.fr-small{--size:53px}#faida-roofs-2026 .fr-nav .fr-button{flex:1 1 140px}#faida-roofs-2026 .fr-stack>.fr-button{flex:1 1 170px}}
+@media(prefers-reduced-motion:reduce){#faida-roofs-2026 *,#faida-roofs-2026 *::before,#faida-roofs-2026 *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div class="fr-shell">
+<header class="fr-header"><img class="fr-character" data-fr-image="character" alt="Персонаж ФАИДА" hidden><div class="fr-header-label">Арабский с ФАИДА</div><img class="fr-logo" data-fr-image="logo" alt="Логотип ФАИДА" hidden></header>
+<div class="fr-content">
+<!-- Вступление, не считается шагом -->
+<section class="fr-screen" data-fr-screen="intro">
+<h1>Ой, крыши перепутались!</h1>
+<p class="fr-lead">Мама путает крыши, ребёнок помогает. Попробуйте короткую игру с арабскими словами.</p>
+<div class="fr-tag">Два домика · две крыши · несколько минут вместе</div>
+<div class="fr-stack"><button type="button" class="fr-button" data-fr-go="1">Начать игру</button></div>
+<p class="fr-minor">Сначала послушайте слова и посмотрите образец. Затем поиграйте с ребёнком за столом.</p>
+</section>
+
+<ol class="fr-stepper" data-fr-stepper hidden aria-label="Этапы игры"><li data-fr-step="1">1. Подготовка</li><li data-fr-step="2">2. Слушаем</li><li data-fr-step="3">3. Играем</li></ol>
+
+<section class="fr-screen" data-fr-screen="1">
+<h2>Подготовим два домика</h2>
+<p>Нарисуйте на листе два квадратных домика: большой и маленький. Из другого листа вырежьте две треугольные крыши подходящего размера.</p>
+<div class="fr-card"><div class="fr-diagram" role="img" aria-label="Большая и маленькая отдельные треугольные крыши над двумя квадратными домиками. Маленькая крыша заметно уже большого домика.">
+<div class="fr-house-set"><div class="fr-house"><div class="fr-roof" aria-hidden="true"></div><div class="fr-square" aria-hidden="true"></div></div><p class="fr-house-label">Большой</p></div>
+<div class="fr-house-set"><div class="fr-house fr-small"><div class="fr-roof" aria-hidden="true"></div><div class="fr-square" aria-hidden="true"></div></div><p class="fr-house-label">Маленький</p></div>
+</div></div>
+<div class="fr-stack"><a class="fr-button" data-fr-link="pdf" target="_blank" rel="noopener noreferrer">Открыть шаблон</a></div>
+<p class="fr-minor">Без принтера тоже получится: квадраты и треугольники можно нарисовать самостоятельно.</p>
+<div class="fr-nav"><button type="button" class="fr-button fr-secondary" data-fr-go="intro">Назад</button><button type="button" class="fr-button" data-fr-go="2">Готово. Слушаем слова</button></div>
+</section>
+
+<section class="fr-screen" data-fr-screen="2">
+<h2>Всего два слова</h2>
+<p>Сначала послушайте сами. Во время игры произносите арабское слово и показывайте соответствующий размер. Русский перевод нужен только вам.</p>
+<div class="fr-grid">
+<div class="fr-card fr-word"><span class="fr-ar" lang="ar" dir="rtl">كَبِيرٌ</span><p>Большой</p><button type="button" class="fr-button fr-audio" data-fr-audio="big">Послушать</button></div>
+<div class="fr-card fr-word"><span class="fr-ar" lang="ar" dir="rtl">صَغِيرٌ</span><p>Маленький</p><button type="button" class="fr-button fr-audio" data-fr-audio="small">Послушать</button></div>
+</div>
+<p>Не нужно просить ребёнка повторять или переводить. Показывайте смысл через предметы, жесты и действия.</p>
+<div class="fr-card"><h3>Посмотрите образец</h3>
+<div class="fr-diagram" aria-label="Демонстрация двух домиков">
+<div class="fr-house-set"><div class="fr-house" data-fr-demo-house="big"><div class="fr-roof"></div><div class="fr-square"></div></div><p class="fr-house-label">Большой домик</p></div>
+<div class="fr-house-set"><div class="fr-house fr-small" data-fr-demo-house="small"><div class="fr-roof"></div><div class="fr-square"></div></div><p class="fr-house-label">Маленький домик</p></div>
+</div>
+<div class="fr-demo-word fr-ar" lang="ar" dir="rtl" data-fr-demo-word aria-live="polite"></div>
+<p class="fr-message" data-fr-demo-status role="status" aria-live="polite"></p>
+<div class="fr-stack"><button type="button" class="fr-button" data-fr-demo-start>Посмотреть образец</button><button type="button" class="fr-button fr-secondary" data-fr-demo-repeat>Повторить</button></div>
+</div>
+<div class="fr-nav"><button type="button" class="fr-button fr-secondary" data-fr-go="1">Назад</button><button type="button" class="fr-button" data-fr-go="3">Теперь играем!</button></div>
+</section>
+
+<section class="fr-screen" data-fr-screen="3">
+<h2>А теперь мама всё перепутает!</h2>
+<p>Положите телефон рядом. Ребёнок играет с бумажными домиками, а вы при необходимости можете ещё раз послушать слова.</p>
+<div class="fr-instruction"><h3>Покажите размеры</h3><p>Покажите большой домик, обведите его широким жестом и произнесите <span lang="ar" dir="rtl">كَبِيرٌ</span>. Затем покажите маленький домик и произнесите <span lang="ar" dir="rtl">صَغِيرٌ</span>.</p></div>
+<div class="fr-instruction"><h3>Перепутайте крышу</h3><p>Приложите маленькую крышу к большому домику. Посмотрите на неё с удивлением, покажите, какая она маленькая, и произнесите <span lang="ar" dir="rtl">صَغِيرٌ</span>. Предложите ребёнку выбрать подходящую крышу.</p></div>
+<div class="fr-instruction"><h3>Дайте исправить</h3><p>Когда ребёнок выберет большую крышу, приложите её к большому домику и произнесите <span lang="ar" dir="rtl">كَبِيرٌ</span>. Порадуйтесь вместе. Затем попробуйте перепутать крышу у маленького домика.</p></div>
+<div class="fr-stack"><button type="button" class="fr-button fr-secondary" data-fr-audio="big"><span lang="ar" dir="rtl">كَبِيرٌ</span> — большой</button><button type="button" class="fr-button fr-secondary" data-fr-audio="small"><span lang="ar" dir="rtl">صَغِيرٌ</span> — маленький</button></div>
+<details><summary>А если пока не получается?</summary><p>Покажите подходящую крышу сами. Если ребёнок хочет просто перекладывать детали — поиграйте вместе и называйте размеры по ситуации. Если потерял интерес — закончите. Проходить все действия необязательно.</p></details>
+<div class="fr-card"><h3>Крыши на месте. Теперь скажем целую фразу</h3>
+<p>Покажите большой домик, обведите его широким жестом и скажите:</p>
+<span class="fr-ar fr-phrase" lang="ar" dir="rtl">الْبَيْتُ كَبِيرٌ</span><p>Дом большой.</p><div class="fr-stack"><button type="button" class="fr-button fr-secondary" data-fr-audio="houseBig">Послушать фразу</button></div>
+<p>Затем покажите маленький домик и скажите:</p>
+<span class="fr-ar fr-phrase" lang="ar" dir="rtl">الْبَيْتُ صَغِيرٌ</span><p>Дом маленький.</p><div class="fr-stack"><button type="button" class="fr-button fr-secondary" data-fr-audio="houseSmall">Послушать фразу</button></div>
+<p class="fr-minor">Ребёнку не нужно повторять. Покажите домик и произнесите соответствующую фразу. Если интересно — поменяйтесь ролями: пусть теперь ребёнок путает крыши.</p>
+</div>
+<div class="fr-end"><h3>Вы попробовали один приём ФАИДА</h3>
+<p>Вы сопровождали понятное действие арабской речью: сначала отдельными словами, затем короткими фразами.</p>
+<p>В программе «Арабский с ФАИДА» практика выстроена последовательно. Мама использует готовые материалы и помогает ребёнку знакомиться с языком в играх и повседневных ситуациях.</p>
+<p class="fr-minor">Одна игра — знакомство с приёмом. Она не проверяет уровень языка и не гарантирует запоминание слов.</p>
+<div class="fr-stack"><a class="fr-button" data-fr-link="manager" target="_blank" rel="noopener noreferrer">Узнать подробности формата с мамой</a></div>
+<div class="fr-stories"><p>Это было только знакомство с одним игровым приёмом. А хотите увидеть реальные результаты — как дети начинают пользоваться арабским? ❤️</p><div class="fr-stack"><a class="fr-button fr-secondary" href="https://t.me/otzivi_faida" target="_blank" rel="noopener noreferrer">Истории наших учеников</a></div></div>
+</div>
+<div class="fr-nav"><button type="button" class="fr-button fr-secondary" data-fr-go="2">Назад</button></div>
+</section>
+<p class="fr-sr" data-fr-live role="status" aria-live="polite"></p>
+</div></div>
+<script>
+(function () {
+  'use strict';
+  /* ============================================================
+   * НАСТРОЙКИ: вставьте прямые HTTPS-ссылки на файлы GetCourse.
+   * Пустые строки означают: файл или ссылка ещё не подключены.
+   * Для character/logo нужны ОТДЕЛЬНЫЕ изображения (PNG/WebP).
+   * Для pdf — ссылка на шаблон (сейчас PNG; чтобы скачивался PDF, замените на PDF-ссылку), для audio — 4 файла MP3/M4A с публичным доступом.
+   * ============================================================ */
+  const CONFIG = {
+    character: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/189/h/95b38d3d067aa01dd011feee126695f5.png',     // URL файла персонажа (без изменений)
+    logo: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/396/h/c17152aeed47b8cbefd86fe4415d7eb8.png',          // URL отдельного изображения логотипа
+    pdf: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/27/h/94887596e6d604e1574dfcf242493c24.png',           // Шаблон PNG; для PDF замените ссылкой на .pdf
+    audio: {
+      big: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/193/h/9fcb204f7cf03c64dc07b961541a169f.m4a',         // كَبِيرٌ
+      small: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/129/h/a66b70a30b39f031bf9e24115dd0e942.m4a',       // صَغِيرٌ
+      houseBig: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/346/h/cf9f7aacd4d939371cc39ada3594b18b.m4a',    // الْبَيْتُ كَبِيرٌ
+      houseSmall: 'https://fs.getcourse.ru/fileservice/file/download/a/457952/sc/103/h/69e3262358cbc945dc950d3bd523850c.m4a'    // الْبَيْتُ صَغِيرٌ
+    },
+    manager: 'https://t.me/Faida_administrator_bot?start=telegram-landing-M05_H3-KKE02-16_10_2026'        // URL чата с менеджером в Telegram
+  };
+  const root = document.getElementById('faida-roofs-2026');
+  if (!root || root.dataset.frReady === '1') return;
+  root.dataset.frReady = '1';
+  const $ = (sel) => root.querySelector(sel);
+  const $$ = (sel) => Array.from(root.querySelectorAll(sel));
+  const valid = value => typeof value === 'string' && /^https:\/\/[^\s]+$/i.test(value.trim());
+  const live = $('[data-fr-live]');
+  let screen = 'intro';
+  let player = null;
+  let playingButton = null;
+  let demoVersion = 0;
+  let demoAudio = null;
+  let silentDemoIndex = 0;
+  const buttonLabels = new WeakMap();
+  const demoWord = $('[data-fr-demo-word]');
+  const demoStatus = $('[data-fr-demo-status]');
+  const words = { big: 'كَبِيرٌ', small: 'صَغِيرٌ' };
+
+  $$('[data-fr-image]').forEach(img => {
+    const src = CONFIG[img.dataset.frImage];
+    if (valid(src)) { img.src = src; img.hidden = false; img.addEventListener('error', () => { img.hidden = true; }); }
+  });
+  $$('[data-fr-link]').forEach(link => {
+    const key = link.dataset.frLink;
+    const href = CONFIG[key];
+    if (valid(href)) { link.href = href; link.hidden = false; }
+    else { link.removeAttribute('href'); link.removeAttribute('target'); link.setAttribute('aria-disabled', 'true'); link.classList.add('fr-unavailable'); link.title = 'Ссылка пока не добавлена'; link.insertAdjacentHTML('afterend', '<span class="fr-missing">Ссылка пока не добавлена</span>'); link.addEventListener('click', e => e.preventDefault()); }
+  });
+  function announce(message) { live.textContent = message; }
+  function stopAudio() {
+    if (player) { player.pause(); player.removeAttribute('src'); player.load(); player = null; }
+    if (playingButton) { playingButton.disabled = false; playingButton.textContent = buttonLabels.get(playingButton) || 'Послушать'; playingButton = null; }
+  }
+  function clearDemo() {
+    demoVersion++;
+    demoAudio = null;
+    $$('[data-fr-demo-house]').forEach(h => h.classList.remove('fr-highlight'));
+    demoWord.textContent = '';
+    demoStatus.textContent = '';
+  }
+  function stopAll() { stopAudio(); clearDemo(); }
+  function changeScreen(next) {
+    stopAll();
+    screen = String(next);
+    root.classList.add('fr-js');
+    $$('[data-fr-screen]').forEach(s => s.hidden = s.dataset.frScreen !== screen);
+    const stepper = $('[data-fr-stepper]');
+    stepper.hidden = screen === 'intro';
+    $$('[data-fr-step]').forEach(li => {
+      if (li.dataset.frStep === screen) li.setAttribute('aria-current', 'step');
+      else li.removeAttribute('aria-current');
+    });
+    const current = $('[data-fr-screen="' + screen + '"]');
+    const heading = current && current.querySelector('h1,h2');
+    if (heading) { heading.setAttribute('tabindex','-1'); heading.focus({preventScroll:true}); }
+    root.scrollIntoView({block:'start',behavior:'instant'});
+    announce(screen === 'intro' ? 'Вступление' : 'Шаг ' + screen + ' из 3');
+  }
+  $$('[data-fr-go]').forEach(b => b.addEventListener('click', () => changeScreen(b.dataset.frGo)));
+  function playAudio(key, button, onEnded, onError) {
+    stopAudio();
+    const src = CONFIG.audio[key];
+    if (!valid(src)) { announce('Озвучка пока не добавлена'); if (onError) onError('missing'); return false; }
+    const audio = new Audio();
+    audio.preload = 'auto';
+    player = audio;
+    if (button) {
+      if (!buttonLabels.has(button)) buttonLabels.set(button, button.textContent);
+      playingButton = button; button.textContent = 'Звучит…'; button.disabled = true;
+    }
+    let settled = false;
+    function fail(message) {
+      if (settled || player !== audio) return;
+      settled = true; stopAudio(); announce(message);
+      if (onError) onError('error');
+    }
+    audio.addEventListener('ended', () => {
+      if (player !== audio || settled) return;
+      settled = true; stopAudio();
+      if (onEnded) onEnded();
+    }, {once:true});
+    audio.addEventListener('error', () => fail('Не удалось загрузить запись. Проверьте ссылку на аудиофайл.'), {once:true});
+    audio.src = src;
+    try {
+      const result = audio.play();
+      if (result && typeof result.catch === 'function') result.catch(() => fail('Браузер не разрешил воспроизведение. Нажмите отдельную кнопку «Послушать».'));
+    } catch (err) { fail('Не удалось запустить запись. Попробуйте кнопку прослушивания ещё раз.'); }
+    return true;
+  }
+  $$('[data-fr-audio]').forEach(button => {
+    buttonLabels.set(button, button.textContent);
+    button.addEventListener('click', () => playAudio(button.dataset.frAudio, button));
+    if (!valid(CONFIG.audio[button.dataset.frAudio])) {
+      button.disabled = true;
+      button.title = 'Озвучка пока не добавлена';
+      button.setAttribute('aria-label', button.textContent + '. Озвучка пока не добавлена');
+      button.insertAdjacentHTML('afterend', '<span class="fr-missing">Озвучка пока не добавлена</span>');
+    }
+  });
+  function highlight(which) {
+    $$('[data-fr-demo-house]').forEach(el => el.classList.toggle('fr-highlight', el.dataset.frDemoHouse === which));
+    demoWord.textContent = words[which];
+  }
+  function demoStart() {
+    const silent = !valid(CONFIG.audio.big) && !valid(CONFIG.audio.small);
+    if (silent) {
+      stopAll();
+      const key = silentDemoIndex % 2 === 0 ? 'big' : 'small';
+      silentDemoIndex++;
+      highlight(key);
+      demoStatus.textContent = 'Озвучка пока не добавлена. Нажмите «Повторить», чтобы увидеть другой размер.';
+      return;
+    }
+    stopAll();
+    const version = demoVersion;
+    let index = 0;
+    const order = ['big', 'small'];
+    function showNext() {
+      if (version !== demoVersion || screen !== '2') return;
+      if (index >= order.length) { demoStatus.textContent = 'Образец завершён. Можно повторить.'; return; }
+      const key = order[index++];
+      highlight(key);
+      if (!valid(CONFIG.audio[key])) {
+        demoStatus.textContent = 'Озвучка пока не добавлена. Используйте «Повторить», чтобы посмотреть другой размер.';
+        return;
+      }
+      demoStatus.textContent = 'Слушаем слово…';
+      playAudio(key, null, () => { if (version === demoVersion) showNext(); }, reason => {
+        if (version === demoVersion) demoStatus.textContent = reason === 'missing' ? 'Озвучка пока не добавлена' : 'Звук не включился. Используйте кнопки «Послушать» над образцом.';
+      });
+    }
+    showNext();
+  }
+  $('[data-fr-demo-start]').addEventListener('click', demoStart);
+  $('[data-fr-demo-repeat]').addEventListener('click', demoStart);
+  // Поначалу все инструкции видны без JS; скрытие экранов только после успешной инициализации.
+  changeScreen('intro');
+})();
+</script>
+</div>
+
+</body></html>
